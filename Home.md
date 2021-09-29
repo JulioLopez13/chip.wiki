@@ -3,4 +3,4 @@
 Esto es para que veas de que va esto
 
 ### Para mayor información
-Escríbame aquí
+[Escríbame aquí](About)
